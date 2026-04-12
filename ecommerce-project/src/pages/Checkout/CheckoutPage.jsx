@@ -42,7 +42,7 @@ export function CheckoutPage({ cart, loadCartData }) {
                     
                     <OrderSummary deliveryOptions={deliveryOptions} cart={cart} loadCartData={loadCartData}/>
 
-                    <PaymentSummary paymentSummary={paymentSummary}/>
+                    <PaymentSummary paymentSummary={paymentSummary} loadCartData={loadCartData}/>
 
                 </div>
             </div>
