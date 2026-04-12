@@ -3,16 +3,38 @@ import { HomePage } from './pages/HomePage'
 import { CheckoutPage } from './pages/CheckoutPage'
 import { OrdersPage } from './pages/OrdersPage'
 import { TrackingPage } from './pages/TrackingPage'
+import  axios from 'axios' 
+import { useEffect, useState } from 'react'
 import './App.css'
 
 
 
 function App() {
+
+  const[cart, setCart] = useState([]);
+  
+  useEffect(()=>{
+  axios.get('/api/cart-items')//http://localhost:3000 can be configured in vite-config.js
+    .then((response)=>{
+        setCart(response.data);
+    })
+  },[]);
+
   return (
     <>
       <Routes>
-        <Route index element={<HomePage />} />
-        <Route path="checkout" element ={<CheckoutPage />} />
+        <Route index element={
+          <HomePage 
+            cart = {cart}
+            setCart = {setCart}
+          />} 
+        />
+        <Route path="checkout" element ={
+          <CheckoutPage 
+            cart = {cart}
+            setCart = {setCart}
+          />} 
+        />
         <Route path="orders" element ={<OrdersPage />} />
         <Route path="tracking" element ={<TrackingPage />} />
       </Routes>

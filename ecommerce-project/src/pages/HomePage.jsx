@@ -3,21 +3,15 @@ import { Header } from '../components/Header';
 import './HomePage.css';
 import { useEffect, useState } from 'react';
 
-export function HomePage() {
+export function HomePage({cart}) {
     const[products, setProducts] = useState([]); 
-    const[cart, setCart] = useState([]);
 
     useEffect(()=>{    
         axios.get('/api/products')//same thing as fetc
             .then((response)=>{
                 setProducts(response.data);
             });
-
-        axios.get('/api/cart-items')//http://localhost:3000 can be configured in vite-config.js
-            .then((response)=>{
-                setCart(response.data);
-            })
-    },[]);
+        },[]);
     
     return (
         <>
