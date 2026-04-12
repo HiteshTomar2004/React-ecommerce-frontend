@@ -13,17 +13,18 @@ export function CheckoutPage({ cart }) {
     const [paymentSummary, setPaymentSummary] = useState([null]);
 
     useEffect(() => {
-        axios.get('/api/delivery-options?expand=estimatedDeliveryTime')
-            .then((response) => {
-                setDeliveryOptions(response.data);
-            });
-    }, []);
+        //can group both functions in one and make response from const to let
+        const getDeliveryOptions = async () =>{
+            const response = await axios.get('/api/delivery-options?expand=estimatedDeliveryTime');
+            setDeliveryOptions(response.data);
+        }
+        getDeliveryOptions();
 
-    useEffect(() => {
-        axios.get('api/payment-summary')
-            .then((response) => {
-                setPaymentSummary(response.data);
-            })
+        const getPaymentSummary = async ()=>{
+            const response = await axios.get('api/payment-summary');
+            setPaymentSummary(response.data);
+        }
+        getPaymentSummary();
     }, []);
 
 
