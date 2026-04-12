@@ -8,12 +8,12 @@ export function HomePage() {
     const[cart, setCart] = useState([]);
 
     useEffect(()=>{    
-        axios.get('http://localhost:3000/api/products')//same thing as fetc
+        axios.get('/api/products')//same thing as fetc
             .then((response)=>{
                 setProducts(response.data);
             });
 
-        axios.get('http://localhost:3000/api/cart-items')
+        axios.get('/api/cart-items')//http://localhost:3000 can be configured in vite-config.js
             .then((response)=>{
                 setCart(response.data);
             })
