@@ -4,7 +4,7 @@ import './HomePage.css';
 import { useEffect, useState } from 'react';
 import { ProductsGrid } from './ProductsGrid';
 
-export function HomePage({cart}) {
+export function HomePage({cart, loadCartData}) {
     const[products, setProducts] = useState([]); 
     
     //useEffect should not return a promise so let the arrow function of useEffect as is
@@ -23,7 +23,10 @@ export function HomePage({cart}) {
             <Header cart={cart} />
 
             <div className="home-page">
-                <ProductsGrid products={products}/>
+                <ProductsGrid 
+                    products={products}
+                    loadCartData={loadCartData}    
+                />
             </div>
         </>
     )
