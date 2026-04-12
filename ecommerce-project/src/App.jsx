@@ -36,6 +36,7 @@ function App() {
           <CheckoutPage 
             cart = {cart}
             setCart = {setCart}
+            loadCartData = {loadCartData}
           />} 
         />
         <Route path="orders" element ={
