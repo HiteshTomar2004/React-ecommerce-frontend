@@ -14,10 +14,10 @@ function App() {
   const[cart, setCart] = useState([]);
   
   useEffect(()=>{
-  axios.get('/api/cart-items?expand=product')//http://localhost:3000 can be configured in vite-config.js //Added expand=? url parameter to access product details which was configured in backend
-    .then((response)=>{
-        setCart(response.data);
-    })
+    axios.get('/api/cart-items?expand=product')//http://localhost:3000 can be configured in vite-config.js //Added expand=? url parameter to access product details which was configured in backend
+      .then((response)=>{
+          setCart(response.data);
+      })
   },[]);
 
   return (
@@ -35,7 +35,11 @@ function App() {
             setCart = {setCart}
           />} 
         />
-        <Route path="orders" element ={<OrdersPage />} />
+        <Route path="orders" element ={
+          <OrdersPage
+            cart = {cart}  
+            />} 
+          />
         <Route path="tracking" element ={<TrackingPage />} />
       </Routes>
     </>
