@@ -1,9 +1,9 @@
 import axios from 'axios'
-import { Header } from '../components/Header'
+import { Header } from '../../components/Header'
 import './OrdersPage.css'
 import { useState, useEffect,Fragment } from 'react' // Fragment imported to give key to order.products array HTML map
 import dayjs from 'dayjs';
-import { formatMoney } from '../utils/money';
+import { formatMoney } from '../../utils/money';
 
 export function OrdersPage({ cart }) {
 
