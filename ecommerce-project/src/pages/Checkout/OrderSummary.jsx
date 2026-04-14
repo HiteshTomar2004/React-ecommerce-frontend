@@ -55,7 +55,7 @@ export function OrderSummary({deliveryOptions, cart, loadCartData}) {
                         </div>
                     </div>
                 );
-            })};
+            })}
         </div>
     );
 }

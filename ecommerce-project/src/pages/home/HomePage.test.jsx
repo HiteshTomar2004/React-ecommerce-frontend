@@ -1,7 +1,7 @@
 import { it, expect, describe, vi, beforeEach } from 'vitest'
 import { render, screen, within } from '@testing-library/react'
 import { MemoryRouter } from 'react-router' // specifically desgined for testing use it around components so the link attributes in further child components do not break
-import userEvent from '@testing-library/user-event'
+//import userEvent from '@testing-library/user-event'
 import axios from 'axios'
 import { HomePage } from './HomePage'
 
