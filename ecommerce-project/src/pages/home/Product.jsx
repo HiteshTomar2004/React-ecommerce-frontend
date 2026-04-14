@@ -21,7 +21,8 @@ export function Product({product, loadCartData}) {
 
     return (
         <div //whenever we loop through an array give it a key to update it. It is given through a prop
-            className="product-container">
+            className="product-container"
+            data-testid="product-container">
             <div className="product-image-container">
                 <img className="product-image"
                     data-testid="product-image"
