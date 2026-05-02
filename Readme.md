@@ -3,7 +3,7 @@
 >  **ARCHITECTURE NOTICE:** The backend code in this repository is considered **Legacy/Deprecated**. It utilizes a reference architecture that suffers from N+1 query problems, global state cart bugs, and inefficient per-item shipping calculations. 
 >
 > **I have engineered a completely rewritten, highly optimized backend for this project using Prisma and advanced database transactions. You can view the superior V2 Backend Architecture here:**
-> **[Link to my New E-Commerce Backend Repo](https://github.com/YourUsername/Your-New-Backend-Repo-Name)**
+> **[Link to my New E-Commerce Backend Repo](https://github.com/HiteshTomar2004/BackendEcomJS)**
 
 ---
 
