@@ -1,12 +1,172 @@
-# React + Vite
+# React E-Commerce Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern e-commerce frontend built with React, Vite, React Router, and Axios. The application provides a complete online shopping experience including product browsing, cart management, checkout, order tracking, and order history.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+* Product catalog with dynamic product loading
+* Shopping cart functionality
+* Checkout workflow
+* Delivery option selection
+* Payment summary calculation
+* Order history page
+* Order tracking page
+* Responsive user interface
+* REST API integration using Axios
+* Client-side routing with React Router
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Frontend
+
+* React 19
+* Vite
+* React Router
+* Axios
+* CSS
+
+### Testing
+
+* Vitest
+* React Testing Library
+* Jest DOM
+
+## Project Structure
+
+```
+src/
+│
+├── components/
+│   ├── Header
+│   ├── Product Components
+│   └── Shared UI Components
+│
+├── pages/
+│   ├── home/
+│   ├── Checkout/
+│   ├── orders/
+│   └── tracking/
+│
+├── App.jsx
+├── main.jsx
+└── styles
+```
+
+## Application Flow
+
+### Home Page
+
+* Fetches products from the backend API
+* Displays products in a grid layout
+* Allows users to add items to their cart
+
+### Checkout Page
+
+* Displays cart contents
+* Shows available delivery options
+* Calculates payment summary
+* Reviews order before purchase
+
+### Orders Page
+
+* Displays previously placed orders
+
+### Tracking Page
+
+* Allows users to track order status
+
+## API Endpoints Used
+
+```
+GET /api/products
+
+GET /api/cart-items?expand=product
+
+GET /api/delivery-options?expand=estimatedDeliveryTime
+
+GET /api/payment-summary
+```
+
+## Installation
+
+### Clone Repository
+
+```
+git clone https://github.com/HiteshTomar2004/React-ecommerce-frontend.git
+```
+
+### Navigate to Project
+
+```
+cd React-ecommerce-frontend/ecommerce-project
+```
+
+### Install Dependencies
+
+```
+npm install
+```
+
+### Start Development Server
+
+```
+npm run dev
+```
+
+Application will run at:
+
+```
+http://localhost:5173
+```
+
+## Build for Production
+
+```
+npm run build
+```
+
+## Preview Production Build
+
+```
+npm run preview
+```
+
+## Testing
+
+Run tests using:
+
+```
+npm run test
+```
+
+## Key Concepts Demonstrated
+
+* React Hooks (useState, useEffect)
+* Component-Based Architecture
+* State Management
+* REST API Consumption
+* Dynamic Data Fetching
+* Client-Side Routing
+* Responsive Design
+* Modular Project Structure
+
+## Future Enhancements
+
+* User Authentication
+* Wishlist Functionality
+* Product Search & Filters
+* Product Reviews & Ratings
+* Stripe/Razorpay Integration
+* Redux/Zustand State Management
+* Admin Dashboard
+* Inventory Management
+
+## Author
+
+**Hitesh Tomar**
+
+GitHub: https://github.com/HiteshTomar2004
+
+---
+
+This project was developed to strengthen frontend development skills and gain hands-on experience with modern React application architecture, API integration, and e-commerce workflows.
